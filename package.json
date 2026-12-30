@@ -43,8 +43,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.21",
-    "@babel/preset-react": "^7.29.17",
+    "@babel/core": "^8.1.9",
+    "@babel/preset-react": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@nestjs/schematics": "^12.1.0",
     "@nestjs/testing": "^12.8.0",
